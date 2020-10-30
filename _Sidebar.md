@@ -10,4 +10,5 @@
 
 ### 개발 문서
 - [Backlog](https://docs.google.com/spreadsheets/d/1JoNtBpVZUKCupKhUhpHzfvt8pS_82fO8/edit#gid=1936612954)
+- [ERD 설계](https://dbdiagram.io/d/5f979dd93a78976d7b79480a)
 - [API 명세](https://github.com/boostcamp-2020/IssueTracker-22/wiki/API-%EB%AA%85%EC%84%B8)
