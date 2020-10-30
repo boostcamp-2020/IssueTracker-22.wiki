@@ -1,27 +1,12 @@
-<details>
-    <summary>팀 그라운드 룰</summary>
+### [🏡 Home](https://github.com/boostcamp-2020/IssueTracker-22/wiki)
 
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+### 규칙
+- [팀 그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-22/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-</details>
+### 회의록
+- 스프린트 계획
+- [데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-22/wiki/Daily-Scrum)
+- [개발 회의](https://github.com/boostcamp-2020/IssueTracker-22/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
-<details>
-    <summary>스프린트</summary>
-
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-
-</details>
-
-<details>
-    <summary>스크럼</summary>
-
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-
-</details>
-
-<details>
-    <summary>API 명세</summary>
-
-<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-
-</details>
+### 개발 문서
+- [API 명세](https://github.com/boostcamp-2020/IssueTracker-22/wiki/API-%EB%AA%85%EC%84%B8)
