@@ -8,6 +8,7 @@
 - [데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-22/wiki/Daily-Scrum)
 - [개발 회의](https://github.com/boostcamp-2020/IssueTracker-22/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [피어 세션](https://github.com/boostcamp-2020/IssueTracker-22/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+- [회고(매주 금요일)] (https://github.com/boostcamp-2020/IssueTracker-22/wiki/%ED%9A%8C%EA%B3%A0)
 
 ### 개발 문서
 - [Backlog](https://docs.google.com/spreadsheets/d/1JoNtBpVZUKCupKhUhpHzfvt8pS_82fO8/edit#gid=1936612954)
