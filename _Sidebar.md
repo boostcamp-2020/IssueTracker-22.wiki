@@ -16,3 +16,4 @@
 - [API 명세](https://github.com/boostcamp-2020/IssueTracker-22/wiki/API-%EB%AA%85%EC%84%B8)
 
 ### 기술 공유 문서
+- [React Routing](https://github.com/boostcamp-2020/IssueTracker-22/wiki/React-Routing)
