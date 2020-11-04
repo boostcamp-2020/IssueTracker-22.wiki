@@ -55,7 +55,7 @@ const BasicExample = () => (
 )
 ```
 
-### Router 컴포넌트
+### Route 컴포넌트
 
 Route 컴포넌트는 popstate가 발생할때마다 자신의 path정보와 일치하는 경우(매칭과정을거쳐)
 
