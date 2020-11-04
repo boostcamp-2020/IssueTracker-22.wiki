@@ -1,0 +1,3 @@
+### 리액트 컨테이너 및 컴포넌트 관련 포스팅(추후 자세하게 상세를 적을 예정)
+* [  (React) Container와 Component - ZeroCho Blog](https://www.google.com/search?q=%EB%A6%AC%EC%95%A1%ED%8A%B8+%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88&rlz=1C1NHXL_koKR839KR839&oq=%EB%A6%AC%EC%95%A1%ED%8A%B8+%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88&aqs=chrome.0.69i59j0l2j0i30.3676j0j7&sourceid=chrome&ie=UTF-8)
+- [[번역] 프레젠테이션 컴포넌트와 컨테이너 컴포넌트 | bono blog](https://blueshw.github.io/2017/06/26/presentaional-component-container-component/)
