@@ -17,3 +17,4 @@
 
 ### 기술 공유 문서
 - [React Routing](https://github.com/boostcamp-2020/IssueTracker-22/wiki/React-Routing)
+- [React Container&Component](https://github.com/boostcamp-2020/IssueTracker-22/wiki/Container-&-Component)
