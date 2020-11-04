@@ -68,7 +68,7 @@ Route 컴포넌트는 popstate가 발생할때마다 자신의 path정보와 일
 <Switch>
     <Route exact path='/' component={Login}/>
     <Route path='/issues' component={Issue}/>
-		<Route component={NoMatch}/>
+    <Route component={NoMatch}/>
  </Switch>
 // 마지막까지 매칭되는 Route가 없으면 Not Found 뜨도록 NoMatch 컴포넌트 렌더링
 ```
