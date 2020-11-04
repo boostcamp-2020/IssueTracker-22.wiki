@@ -62,6 +62,7 @@ Route 컴포넌트는 popstate가 발생할때마다 자신의 path정보와 일
 자신이 가지고 있는 component를(About, Users,Home) 렌더링(React.createElement())한다.
 
 ```jsx
+import { Login, Issue } from './pages';
 // 각 path에 해당하는 component 렌더링
 // <Switch>는 하위 Route 중 매칭되는 첫번째 컴포넌트 렌더링한다.
 // exact 붙이지 않으면 '/issues'도 '/'를 포함하므로 '/'에 해당되는 컴포넌트를 렌더링하게 된다.
