@@ -3,7 +3,6 @@
 - javascript testing framework
 - Babel, TypeScript, Node, React, Angular, Vue 등을 사용한 프로젝트와 함께 동작
 - 테스트 파일 감지하여 한꺼번에 실행 (기본 설정:  _ _ test _ _ 폴더 내의 js 파일 또는 .test.js / .spec.js 파일 감지)
-- 비동기 코드를 검증할 때 jest는 테스트가 언제 끝나는지 알아야 하므로
 
 ### [supertest](https://github.com/visionmedia/supertest)
 
