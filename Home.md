@@ -1,13 +1,12 @@
 ## 🏡 Home
 ### ✨ Team 22 Member
 
-| 번호 | 이름 |
-| ---- | ---- |
-| J039 | 김서영 |
-| J130 | 윤준성 |
-| J170 | 임지영 |
-| J223 | 김병국 |
-
+| 번호 | 이름 | github ID |
+| ---- | ---- | ---- |
+| J039 | 김서영 | [@caribouuuu](https://github.com/caribouuuu) |
+| J130 | 윤준성 | [@mistercle](https://github.com/mistercle) |
+| J170 | 임지영 | [@YimJiYoung](https://github.com/YimJiYoung) |
+| J223 | 김병국 | [@rlaqudrnr810](https://github.com/rlaqudrnr810) |
 
 ### 규칙
 - [팀 그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-22/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
