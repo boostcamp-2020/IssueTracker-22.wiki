@@ -31,7 +31,7 @@
 
 **Code** : `200 OK`
 
-**Content examples**
+**Content** :
 ```json
 "users": [
       {
@@ -54,7 +54,7 @@
 
 **Code** : `200 OK`
 
-**Content examples**
+**Content** :
 ```json
  "user": {
       "id": 3,
