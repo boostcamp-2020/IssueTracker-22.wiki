@@ -12,8 +12,8 @@
 ### 피어 세션
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-22/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 - [Week 2](https://github.com/boostcamp-2020/IssueTracker-22/wiki/Week2-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
-- [Week 3](https://github.com/boostcamp-2020/IssueTracker-22/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week3)
-- [Week 3](https://github.com/boostcamp-2020/IssueTracker-22/wiki/Week3-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---%EC%9C%A4%EC%A4%80%EC%84%B1,-%EC%9E%84%EC%A7%80%EC%98%81)
+- [Week 3-1](https://github.com/boostcamp-2020/IssueTracker-22/wiki/%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Week3)
+- [Week 3-2](https://github.com/boostcamp-2020/IssueTracker-22/wiki/Week3-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---%EC%9C%A4%EC%A4%80%EC%84%B1,-%EC%9E%84%EC%A7%80%EC%98%81)
 
 ### 개발 문서
 - [Backlog](https://docs.google.com/spreadsheets/d/1JoNtBpVZUKCupKhUhpHzfvt8pS_82fO8/edit#gid=1936612954)
